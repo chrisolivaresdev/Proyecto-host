@@ -1,0 +1,40 @@
+Proyectos de Microfrontends con React, Vite y Module Federation
+Este repositorio contiene un conjunto de proyectos interconectados que demuestran la arquitectura de Microfrontends utilizando React, Vite y Module Federation. Se compone de un Host principal y dos microfrontends que muestran información y filtros de personajes de las series Rick y Morty y Pokémon.
+
+🚀 Proyectos
+1. Host (Proyecto Principal)
+Este es el proyecto central que orquesta y carga los microfrontends. Actúa como el contenedor principal, ofreciendo una interfaz con dos botones que te permiten navegar y cargar dinámicamente el microfrontend de Rick y Morty o el de Pokémon.
+
+Tecnologías: React, Vite, Module Federation.
+
+Función: Punto de entrada para la aplicación, navegación entre microfrontends.
+
+1. Instalación de Dependencias
+Para cada uno de los tres proyectos (Host, Rick y Morty, Pokémon), navega a su directorio correspondiente en tu terminal y ejecuta el siguiente comando para instalar todas las dependencias de Node.js:
+
+Bash
+cd nombre-del-proyecto # Ejemplo: cd host, cd rick-and-morty, cd pokemon
+npm install
+
+2. Levantar los Microfrontends (Modo de Previsualización)
+Es fundamental que los microfrontends estén corriendo para que el Host pueda consumirlos. Para cada microfrontend rick-and-morty (https://github.com/chrisolivaresdev/RickAndMortyApp)
+y pokemon (https://github.com/chrisolivaresdev/PokemonApp), ejecuta el siguiente comando en su respectivo directorio:
+
+Bash
+cd rick-and-morty
+npm run preview
+
+Bash
+cd pokemon
+npm run preview
+
+Esto iniciará un servidor de previsualización para cada microfrontend, haciéndolos accesibles para el Host.
+
+3. Levantar el Host (Modo de Desarrollo)
+Una vez que ambos microfrontends estén en ejecución en modo de previsualización, puedes iniciar el proyecto Host. Navega al directorio del Host y ejecuta:
+
+Bash
+cd host
+npm run dev
+
+Esto levantará el Host en tu entorno de desarrollo, y podrás interactuar con los botones para cargar los microfrontends de Rick y Morty o Pokémon.
